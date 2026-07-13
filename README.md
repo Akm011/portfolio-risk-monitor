@@ -77,14 +77,14 @@ pytest
 
 | Area | Suggested Owner |
 |------|-----------------|
-| Data Ingestion Agent | Krishna |
-| Risk Analysis Agent | JB |
-| Compliance Agent | Ashutosh |
-| News Sentiment / RAG | Kalap |
-| Report + Frontend | GP / JB |
-| LangGraph + FastAPI orchestration | Ashutosh |
-| AgentOps + vector store | Krishna |
-| Human-in-the-loop flow | Eswar |
+| Data Ingestion Agent |  |
+| Risk Analysis Agent |  |
+| Compliance Agent |  |
+| News Sentiment / RAG |  |
+| Report + Frontend |  |
+| LangGraph + FastAPI orchestration |  |
+| AgentOps + vector store |  |
+| Human-in-the-loop flow |  |
 
 ## MVP Notes
 
